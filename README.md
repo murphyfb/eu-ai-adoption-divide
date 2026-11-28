@@ -1,5 +1,32 @@
 # Europe's AI Adoption Divide
 
+## Live dashboard and repository
+
+- **Live Dashboard:** https://eu-ai-adoption-divide-jpn6dhsgpjs8inmemdgcre.streamlit.app/ — public deployment and normal page/chart rendering are student-confirmed.
+- **GitHub repository:** [murphyfb/eu-ai-adoption-divide](https://github.com/murphyfb/eu-ai-adoption-divide)
+
+### Deployment information
+
+|Setting|Value|Verification note|
+|---|---|---|
+|Platform|Streamlit Community Cloud|Student-reported; cloud settings were not accessible in this workspace.|
+|Repository|`murphyfb/eu-ai-adoption-divide`|Matches the supplied URL and the local `origin` remote.|
+|Branch|`main`|Local checked-out branch; Cloud branch setting is student-reported.|
+|Entry file|`app.py`|Present at repository root; Cloud entrypoint setting is student-reported.|
+|Python version|3.11|Student-reported; no checked-in runtime pin or cloud configuration was found to independently verify it.|
+|Public Dashboard|https://eu-ai-adoption-divide-jpn6dhsgpjs8inmemdgcre.streamlit.app/|URL supplied by the student; public page rendering was manually checked by the student.|
+|Git tag|`assignment3-final`|Local tag exists and peels to the current `main` commit; see the deployment evidence report.|
+|Current `main` commit|`df0c9eda702c96b0c5884fc5b41dcf7d2480f9b3`|Verified locally with `git rev-parse HEAD`.|
+
+## Dashboard overview
+
+1. **AI Adoption Trend** — compares Small, Medium and Large enterprise adoption rates across the four published survey waves; geography can switch between the EU27 aggregate and a country.
+2. **Enterprise Size Comparison** — compares adoption percentages for the three enterprise-size groups across selected countries in a selected year.
+3. **Adoption Gap Ranking** — ranks countries by the Large-minus-Small difference in percentage points, with a zero baseline and break markers.
+4. **Country Adoption Heatmap** — scans country-by-wave variation for a selected enterprise-size group, with direct cell values and a supporting table.
+
+The student reports manually opening the public application and confirming that the page and displayed charts rendered normally. This does not establish that every filter was tested or that a loading-time target was met.
+
 ## Research question
 
 From 2021 to 2025, did AI adoption among EU enterprises become more broadly distributed across firm sizes, or did the adoption gap between large and small enterprises persist or widen?
@@ -18,7 +45,7 @@ This is arguable: the published EU27 rates rise across size groups while the lar
 
 ## Individual project status
 
-The student confirms that this project was completed independently, with no other student contributors. The student's name is not recorded in this workspace and must be added by the student where required. The official brief states that Assignment 3 groups consist of **4–5 students**, that groups are allocated and final, and that one portfolio is submitted per group. The brief does not document an individual-submission exemption. The student must confirm with the teaching team whether this individual submission is permitted; this README does not claim an exemption.
+The student confirms that this project was completed independently, with no other student contributors. The student reports that the instructor authorized an individual submission and confirmed that a single-person provenance record is acceptable. This authorization is recorded from the student's confirmation; no separate written approval is stored in the project. The student's name is not recorded in this workspace and must be added where required.
 
 ## Run locally
 
@@ -62,6 +89,6 @@ This is a factual draft based on the workspace and the student's explicit confir
 
 ## Rubric and submission status
 
-The current evidence audit is **26 PASS, 1 PARTIAL, 1 NOT VERIFIED, and 2 FAIL**. #14 reflects the student's confirmation of the classroom explanation; #18 remains PASS; #21 remains PARTIAL by the student's decision. #28 is NOT VERIFIED pending the teaching team's decision on an individual submission under the 4–5 person group requirement. #19 (public deployment) and #27 (assessed Git commit/tag) remain FAIL because they have not been completed.
+The last full 30-check audit (Stage 4C) recorded **26 PASS, 1 PARTIAL, 1 NOT VERIFIED, and 2 FAIL**. That audit predates the deployment and tag verification documented here. #14 reflects the student's confirmation of the classroom explanation; #18 remains PASS; #21 remains PARTIAL, with no further optimization planned. The student now reports instructor approval for individual work and single-person provenance. The current workspace verifies that `assignment3-final` resolves to the current `main` commit, but the exact revision configured in Streamlit Cloud and the public loading-time threshold remain unverified. See [stage6_deployment_evidence.md](stage6_deployment_evidence.md) for the updated evidence checklist.
 
-This is a local development project. It has not been publicly deployed, pushed to GitHub, or given an assessed commit/tag. See [rubric_checklist.md](rubric_checklist.md) for criterion evidence and [stage4c_individual_submission_readiness.md](stage4c_individual_submission_readiness.md) for unresolved course and submission decisions.
+The student reports that the project is publicly deployed and has manually checked the page and charts. The public URL still needs to be entered above. Stage 6.1 does not create commits, change tags, push to GitHub, or modify deployment settings. See [rubric_checklist.md](rubric_checklist.md) for the last full rubric audit and [stage6_deployment_evidence.md](stage6_deployment_evidence.md) for deployment/version details and remaining checks.
