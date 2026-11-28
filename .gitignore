@@ -1,0 +1,18 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local secrets/configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Course source material and recording; do not publish with the project
+Assignment 3 Part 1_ Recorded presentation.pdf
+Assignment 3 Part 2_ Final portfolio.pdf
+
+# Local test-server logs
+audit_artifacts/fresh_streamlit*.log

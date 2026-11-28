@@ -1,0 +1,60 @@
+{
+  "models": {
+    "protanopia": "Machado, Oliveira & Fernandes (2009)",
+    "deuteranopia": "Machado, Oliveira & Fernandes (2009)",
+    "tritanopia": "Brettel, Vi\u00e9not & Mollon (1997), DaltonLens-Python 0.1.5"
+  },
+  "severity": 1.0,
+  "references": [
+    "https://doi.org/10.1109/TVCG.2009.113",
+    "https://doi.org/10.1364/JOSAA.14.002647"
+  ],
+  "note": "Full-severity protanopia/deuteranopia use Machado severity-1 transforms; true tritanopia uses the Brettel 1997 dichromacy model.",
+  "source_palette": {
+    "10-49": "#0072B2",
+    "50-249": "#E69F00",
+    "GE250": "#009E73",
+    "Gap positive": "#0072B2",
+    "Gap negative": "#D55E00"
+  },
+  "simulated_hex": {
+    "protanopia": {
+      "10-49": "#5375B5",
+      "50-249": "#B9A200",
+      "GE250": "#9A9271",
+      "Gap positive": "#5375B5",
+      "Gap negative": "#817100"
+    },
+    "deuteranopia": {
+      "10-49": "#3B67B1",
+      "50-249": "#CAB411",
+      "GE250": "#8A8676",
+      "Gap positive": "#3B67B1",
+      "Gap negative": "#9E8C00"
+    },
+    "tritanopia": {
+      "10-49": "#007894",
+      "50-249": "#ED939E",
+      "GE250": "#3C95AF",
+      "Gap positive": "#007894",
+      "Gap negative": "#D85469"
+    }
+  },
+  "size_palette_pairwise_delta_e76": {
+    "protanopia": {
+      "10-49 vs 50-249": 109.52,
+      "10-49 vs GE250": 58.17,
+      "50-249 vs GE250": 51.56
+    },
+    "deuteranopia": {
+      "10-49 vs 50-249": 121.65,
+      "10-49 vs GE250": 55.69,
+      "50-249 vs GE250": 66.18
+    },
+    "tritanopia": {
+      "10-49 vs 50-249": 66.26,
+      "10-49 vs GE250": 11.34,
+      "50-249 vs GE250": 62.61
+    }
+  }
+}

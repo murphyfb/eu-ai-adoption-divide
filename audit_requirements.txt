@@ -1,0 +1,2 @@
+# Optional local QA tools only; not required by the Streamlit application.
+daltonlens==0.1.5
